@@ -1,17 +1,16 @@
 <!doctype html>
 <!--
-  DRAFT privacy policy for Saltella. It describes what the app does today; it is not legal
-  advice. Before publishing:
-  1. Check the company name and contact email.
-  2. "Usage statistics": keep it only if you add Firebase (google-services.json). Without
-     Firebase the app sends no statistics at all, so remove the section, and answer the Play
-     Data safety form the same way.
-  3. "Children": this text fits a Play target audience of 13 and over. If you include children
+  Privacy policy for Saltella. It describes what the app does today; it is not legal advice.
+  Before publishing:
+  1. Check the company name, the contact email and the reply time under "Delete your data".
+  2. It covers the version with sign-in, cloud save, the leaderboard, the shared daily
+     challenge and live races, on Android and iPhone. Have it online before that version.
+  3. "Children": this text fits a target audience of 13 and over. If you include children
      under 13, the Families policy applies and this section (and the ad settings) must change.
-  4. Host it at https://aserenapps.github.io/saltella/privacy-policy.html: copy it to the local
-     aseren-site folder (saltella/privacy-policy.html), which is a plain folder, not a git repo,
-     and upload it by hand to the aserenapps.github.io repository. Then put that link in Play
-     Console. The app's About screen already points there (src/about.config.ts).
+  4. Host it at https://aserenapps.github.io/saltella/privacy-policy.html: keep the local
+     aseren-site copy (saltella/privacy-policy.html) identical, and upload that by hand to the
+     aserenapps.github.io repository. The app's About screen points there (src/about.config.ts).
+     The deletion link for Google Play is the same address with #delete-data at the end.
   Update it whenever the app starts collecting anything new.
 -->
 <html lang="en">
@@ -29,62 +28,136 @@
   main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
   h1 { font-size: 28px; line-height: 1.25; margin: 0 0 4px; }
   h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
   p, li { color: var(--dim); }
   strong { color: var(--text); }
   a { color: var(--link); }
   .updated { margin: 0 0 24px; }
+  .notice { border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
 </style>
 </head>
 <body>
 <main>
 <h1>Saltella Privacy Policy</h1>
-<p class="updated">Last updated: 24 November 2026</p>
+<p class="updated">Last updated: 24 December 2026</p>
 
-<p>This policy explains what information the Saltella app ("the app") uses, why, and the
-choices you have. The app is made by Aseren ("we", "us"). You can contact us at
-<a href="mailto:mobileprg@gmail.com">mobileprg@gmail.com</a>.</p>
+<p>This policy explains what information the Saltella app ("the app"), also listed as
+"Saltella: Paper Hop", uses, why, and the choices you have. The app is made by Aseren ("we",
+"us"). You can contact us at <a href="mailto:mobileprg@gmail.com">mobileprg@gmail.com</a>.</p>
 
-<p>The app has no accounts. We never ask for your name, email address, phone number,
-contacts, photos, microphone or precise location.</p>
+<p class="notice"><strong>Want your data deleted?</strong> See
+<a href="#delete-data">Delete your data</a>. It also works if you no longer have the app.</p>
+
+<h2>In short</h2>
+<ul>
+<li>You can play without an account. Signing in is optional.</li>
+<li>Without signing in, your progress stays on your device.</li>
+<li>If you join the leaderboard or play a live race, other players see a name made up by the
+app and your results. They never see your email address, your real name or the player name you
+typed.</li>
+<li>The app shows ads from Google, and can send usage statistics that you can turn off.</li>
+<li>We never ask for your phone number, or for access to your contacts, photos, microphone or
+precise location, and we do not sell your personal information.</li>
+</ul>
 
 <h2>Information stored on your device</h2>
-<p>To keep your progress, the app saves the following <strong>only on your device</strong>:
-the stages you have cleared, your stars, best times and collectibles found, the character you
-chose, which tips you have already seen, your settings (such as theme, language, sound,
-vibration and accessibility options), and counters that limit how often ads appear. We cannot
-see this information.</p>
-<p>If backup is turned on for your Android device, Android may include this information in
-your device backup to your Google account, so your progress can return after you reinstall.
-This is managed by Google under your Google account settings.</p>
-<p>Uninstalling the app, or clearing its data in your device settings, deletes this
-information from your device.</p>
+<p>The app saves the following on your device: your progress (such as stages cleared, stars,
+best times and distances, collectibles and the character you chose), the player name you typed
+or the app made for you, which tips you have already seen, your settings, and counters that
+limit how often ads appear. This information leaves your device only as described in the
+sections below.</p>
+<p>If backup is turned on for your device, Google (Android) or Apple (iPhone and iPad) may
+include this information in your device backup. They manage it under your account settings
+with them.</p>
+<p>Uninstalling the app removes this information from your device. It does not remove
+information stored online; for that, see <a href="#delete-data">Delete your data</a>. On
+iPhone and iPad, the system may keep the app's sign-in after the app is removed.</p>
+
+<h2>Signing in and saving your progress (optional)</h2>
+<p>You can sign in with Google or, on iPhone and iPad, with Apple, to keep your progress and
+continue on another device. Your password is checked by Google or Apple; the app never sees
+it.</p>
+<ul>
+<li><strong>Google</strong> gives us your email address, your profile name, the link to your
+profile picture if you have one, and an ID for your account.</li>
+<li><strong>Apple</strong> gives us an ID for your account. The app does not ask Apple for your
+name or email address.</li>
+</ul>
+<p>We use this only to recognize your account. While you are signed in, your progress and your
+player name are also saved online. Other players cannot see this save. We can, but only look at
+it when needed to help you or to fix a problem.</p>
+
+<h2>Player ID</h2>
+<p>When you join the leaderboard, start your first live race or sign in, the app creates a
+random player ID. It is needed to store your results and connect you to other players. It is
+not made from your device or your advertising ID. If you do none of these things, no player ID
+is created.</p>
+
+<h2>Leaderboard (optional)</h2>
+<p>If you join the leaderboard, the following is stored online and can be seen by other
+players: a name made up by the app (such as "Swift Fox 482"), your best ranked distance, your
+stars, and your time in the latest daily challenge you completed. We also store when an entry
+was last changed. Entries are stored under your player ID, which the app does not show.</p>
+
+<h2>Live races (optional)</h2>
+<ul>
+<li><strong>While you look for an opponent,</strong> your player ID, your level and a room code
+are on a waiting list that the app of other players can read.</li>
+<li><strong>In a race,</strong> your opponent's app receives your player ID, made-up name,
+level, character, position in the stage, finish time, whether you are connected, and technical
+details the race needs, such as the app version and how many rows fit on your screen.</li>
+<li><strong>With a code for a friend,</strong> you choose who gets the code. The app does not
+see who you send it to.</li>
+</ul>
+<p>Race information is used only to run the race and is normally deleted when both players have
+left it. If the connection is lost, some of it can stay stored for longer.</p>
+
+<h2>Daily challenge</h2>
+<p>So that everyone plays the same daily challenge, the app downloads a list of stages from
+Google's servers. It sends no player ID for this, but as with any internet connection, the
+server receives your IP address.</p>
+
+<h2>Where online information is stored</h2>
+<p>For sign-in, saved progress, the leaderboard, the daily challenge and live races we use
+<strong>Google Firebase</strong>, which processes the information for us. Saved progress,
+leaderboard entries and races are stored in Belgium (European Union). Google runs the sign-in
+service in the United States. Firebase also processes technical information such as your IP
+address and device type, to provide the service and keep it secure. According to Google, the
+sign-in service keeps IP addresses for a few weeks, and the database for live races keeps them
+for a few days.</p>
+<p>We keep your saved progress, leaderboard entry and sign-in information until you delete them
+or ask us to. Read more in
+<a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Advertising</h2>
-<p>The app is free and shows ads from <strong>Google AdMob</strong>. Ads never interrupt a run:
-after a fall you can choose to watch an ad to carry on from where you fell, and an ad may
-sometimes appear after a run ends. Ads are limited to family-friendly content (rated PG).</p>
+<p>The app is free and shows ads from <strong>Google AdMob</strong>. Ads never interrupt a run or
+a race. After a fall you can choose to watch an ad to carry on from where you fell. An ad may
+also appear after a run ends, or before the app looks for an opponent or creates a race code.
+Ads are limited to family-friendly content (rated PG).</p>
 <p>To show and measure ads and to prevent fraud, Google may collect information such as your
 device's advertising ID, IP address (from which an approximate location can be inferred),
-device type and operating system, and how you interact with ads. This information is
-collected and processed by Google, not by us.</p>
+device type and operating system, how you interact with ads, and technical information such as
+launch times and crashes. This information is collected and processed by Google. We do not give Google your player ID, player name, email
+address or results for advertising.</p>
 <p>Where the law requires it, including in the European Economic Area, the United Kingdom,
 Switzerland and some US states, the app asks for your consent using Google's consent form
 before ads are requested. Where Google offers it, you can change your choice at any time with
 the ad privacy option in the app's settings. Without consent to personalised ads, Google may
 still show non-personalised ads, which use more limited information.</p>
-<p>You can also reset or delete your advertising ID in your Android settings, under
-Privacy &gt; Ads.</p>
+<p>On Android, you can reset or delete your advertising ID in your device settings, under
+Privacy &gt; Ads. On iPhone and iPad, you control whether apps may track you under Settings
+&gt; Privacy &amp; Security &gt; Tracking.</p>
 <p>Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google
 uses information from sites or apps that use its services</a> and the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>Usage statistics</h2>
-<p>The app can send anonymous gameplay statistics to <strong>Google Analytics for
-Firebase</strong>, so we can see which stages are played and improve the game. These include
-events such as starting or finishing a stage, how it ended, the time taken, the character
-used, the row reached, using Rewind, a revive or a checkpoint, using an in-game device, and
-whether an ad was offered or watched. They never include anything that identifies you by
-name, and the app sets no user ID.</p>
+<p>The app can send gameplay statistics to <strong>Google Analytics for Firebase</strong>, so we
+can see which stages are played and improve the game. These include events such as starting or
+finishing a stage, how it ended, the time taken, the character used, the row reached, using
+Rewind, a revive or a checkpoint, using an in-game device, whether an ad was offered or
+watched, whether a player name was typed or made by the app, and how a live race was arranged
+and how it ended. They never include your name, email address, player ID or a race code.</p>
 <p>Google Analytics also uses an app instance identifier and records basic device
 information, such as device model, operating system version and approximate location
 derived from your IP address. The app tells Google Analytics not to use this information for
@@ -94,9 +167,55 @@ turn them off at any time with the usage statistics switch in the app's settings
 choice is always respected. Statistics are kept for no longer than 14 months.</p>
 
 <h2>Sharing and selling</h2>
-<p>We do not sell your personal information. Apart from the information Google collects
-through the advertising and statistics services described above, the app does not share
-information with anyone.</p>
+<p>We do not sell your personal information. It is shared only as described above:</p>
+<ul>
+<li>with other players, if you join the leaderboard or play live races;</li>
+<li>with Google, which provides our online storage, sign-in, statistics and ads;</li>
+<li>with Apple, if you sign in with Apple.</li>
+</ul>
+<p>Companies that process this information for us must protect it at least as well as this
+policy describes. We may also have to share information where the law requires it.</p>
+
+<h2 id="delete-data">Delete your data</h2>
+<p>This is how to delete the online data of <strong>Saltella</strong> (Saltella: Paper Hop) by
+<strong>Aseren</strong>.</p>
+
+<h3>In the app</h3>
+<ul>
+<li><strong>If you are signed in:</strong> open Settings, then "My account", and choose "Delete
+my online data". You will be asked to choose your account again. This deletes your saved
+progress, your leaderboard entry, your daily challenge time and your sign-in.</li>
+<li><strong>If you joined the leaderboard without signing in:</strong> open Challenges, then the
+leaderboard, and choose "Leave the leaderboard". This deletes your leaderboard entry, your
+daily challenge time and your player ID.</li>
+</ul>
+<p>The progress on your device stays until you uninstall the app or clear its data.</p>
+
+<h3>Without the app</h3>
+<p>Write to <a href="mailto:mobileprg@gmail.com?subject=Delete%20my%20Saltella%20data">mobileprg@gmail.com</a>
+with the subject "Delete my Saltella data". You do not need to install the app again. So that
+we can find your data, tell us:</p>
+<ul>
+<li><strong>Signed in with Google:</strong> write from the email address of that Google
+account.</li>
+<li><strong>Signed in with Apple:</strong> we do not have your email address, so tell us that you
+used Apple, your player name, your leaderboard name if you had one, and roughly how far you had
+played.</li>
+<li><strong>Leaderboard without signing in:</strong> your leaderboard name, and roughly your best
+distance and stars.</li>
+</ul>
+<p>Because the leaderboard can be seen by others, we may ask for more details, to make sure we
+do not delete another player's data. We answer within 30 days.</p>
+<p>If you only played live races without signing in or joining the leaderboard, just a random
+player ID remains, with no name or email address. We usually cannot tell which one is
+yours.</p>
+
+<h3>What happens after deletion</h3>
+<p>Your data is removed from the app's online services. According to Google, sign-in information
+is removed from its live and backup systems within 180 days. If you signed in with Apple, you
+can also remove Saltella from the apps that use Sign in with Apple, in your Apple Account
+settings. Advertising and statistics information held by Google is not linked to your player
+ID; see the sections above for how to control it.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13, and we do not knowingly collect personal
@@ -104,16 +223,17 @@ information from them. If you believe a child has provided us with information, 
 and we will help remove it.</p>
 
 <h2>Security</h2>
-<p>Information sent to Google's advertising and statistics services is encrypted in transit.
-Information saved on your device is protected by your device's own security.</p>
+<p>Information sent between the app and Google's services is encrypted in transit. Access rules
+on our online storage keep other players from opening your saved progress. Information saved on
+your device is protected by your device's own security.</p>
 
 <h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to access, correct or delete
-personal information about you, or to object to how it is used. Because we do not hold
-information that identifies you, most of these choices are available directly in the app
-and your device settings, as described above. For anything else, or for information held by
-Google, contact us at <a href="mailto:mobileprg@gmail.com">mobileprg@gmail.com</a> and we
-will help.</p>
+<p>Depending on where you live, you may have the right to access, correct, delete or receive a
+copy of personal information about you, to object to or restrict how it is used, to withdraw
+your consent, and to complain to your data protection authority. Many of these choices are
+available directly in the app and your device settings, as described above. For anything else,
+contact us at <a href="mailto:mobileprg@gmail.com">mobileprg@gmail.com</a> and we will
+help.</p>
 
 <h2>Changes to this policy</h2>
 <p>If the app starts using information in a new way, we will update this page and the date
